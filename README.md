@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Payroll-Tax-Compliance/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Payroll-Tax-Compliance?style=flat-square&logo=github&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Payroll-Tax-Compliance/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Payroll-Tax-Compliance?style=flat-square&logo=github&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Payroll-Tax-Compliance/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Payroll-Tax-Compliance?style=flat-square&logo=github&color=blue" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Payroll-Tax-Compliance/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Payroll-Tax-Compliance?style=flat-square&color=green" alt="License" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Payroll-Tax-Compliance/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Payroll-Tax-Compliance?style=flat-square&color=red" alt="Issues" /></a>
@@ -67,9 +67,9 @@ The table below is sorted by **company size (revenue/valuation) descending**.
 
 ## Open-Source GitHub Projects
 
-Sorted by **GitHub stars (descending)**. Each entry includes a live star badge linking to the stargazers page.
+Sorted by **GitHub_Stars (descending)**. Each entry includes a live Stars_Badge linking to the stargazers page.
 
-| Stars | Project | Language | Description | License | Jurisdiction Focus |
+| GitHub_Stars | Project | Language | Description | License | Jurisdiction Focus |
 |-------|---------|----------|-------------|---------|-------------------|
 | [![frappe/hrms stars](https://img.shields.io/github/stars/frappe/hrms?style=social)](https://github.com/frappe/hrms/stargazers) | **[frappe/hrms](https://github.com/frappe/hrms)** (9,279 ⭐) | Python (Frappe Framework) | Full-featured open-source HR & Payroll: employee lifecycle, attendance, leave, payroll processing, tax computation, expense claims, recruitment, performance. Multi-country statutory packs via extensions. | GNU AGPL-3.0 | Global (extensible per country) |
 | [![horilla/horilla-hr stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social)](https://github.com/horilla/horilla-hr/stargazers) | **[horilla/horilla-hr](https://github.com/horilla/horilla-hr)** (1,564 ⭐) | Python (Django) | Free, open-source HR software: employee management, attendance, leave, recruitment, onboarding, performance, payroll basics. Modular, self-hosted, actively maintained. | MIT | Global (payroll extensible) |
@@ -83,7 +83,7 @@ Sorted by **GitHub stars (descending)**. Each entry includes a live star badge l
 
 ### Additional Notable Open-Source Options
 
-| Stars | Project | Language | Description | License | Jurisdiction |
+| GitHub_Stars | Project | Language | Description | License | Jurisdiction |
 |-------|---------|----------|-------------|---------|--------------|
 | [![PolicyEngine/policyengine-us stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-us?style=social)](https://github.com/PolicyEngine/policyengine-us/stargazers) | **[PolicyEngine/policyengine-us](https://github.com/PolicyEngine/policyengine-us)** (185 ⭐) | Python | US tax-benefit rules engine: federal/state income tax, payroll tax (FICA, SECA), SNAP, Medicaid, housing assistance. API + web simulator. | MIT | United States |
 | [![yarsa/nepal-compliance stars](https://img.shields.io/github/stars/yarsa/nepal-compliance?style=social)](https://github.com/yarsa/nepal-compliance/stargazers) | **[yarsa/nepal-compliance](https://github.com/yarsa/nepal-compliance)** (184 ⭐) | Python (ERPNext) | Open-source ERP for **Nepal** with HR, Payroll & Accounting compliance (SSF, CIT, TDS, VAT). Based on ERPNext/Frappe. | GNU AGPL-3.0 | Nepal |
