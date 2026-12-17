@@ -134,7 +134,7 @@
   
   <!-- Subtitle - Foreground, always visible -->
   <text x="600" y="178" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.3px">
-    Curated SaaS Platforms & Open-Source Projects for Multi-Jurisdiction Payroll & Tax Compliance
+    Curated SaaS Platforms &amp; Open-Source Projects for Multi-Jurisdiction Payroll &amp; Tax Compliance
   </text>
   
   <!-- Version/Date badge -->
